@@ -1,0 +1,85 @@
+
+<html>
+<head>
+<script>
+function add()
+{
+ var num1,num2,sum;
+num1= parseInt(document.getElementById("txtFirstNumber").value);
+num2= parseInt(document.getElementById("txtSecondNumber").value);
+sum=num1 + num2;
+document.getElementById("txtAnswer").value=sum;
+}
+function sub()
+{ 
+var num1,num2,sub;
+num1= parseInt(document.getElementById("txtFirstNumber").value);
+num2= parseInt(document.getElementById("txtSecondNumber").value);
+sub=num1 - num2;
+document.getElementById("txtAnswer").value=sub;
+}
+function mul()
+{ 
+var num1,num2,mul;
+num1= parseInt(document.getElementById("txtFirstNumber").value);
+num2= parseInt(document.getElementById("txtSecondNumber").value);
+mul=num1 * num2;
+document.getElementById("txtAnswer").value=mul;
+}
+function div()
+{ 
+var num1,num2,div;
+num1= parseInt(document.getElementById("txtFirstNumber").value);
+num2= parseInt(document.getElementById("txtSecondNumber").value);
+div=num1 / num2;
+document.getElementById("txtAnswer").value=div;
+}
+function mod()
+{ 
+var num1,num2,mod;
+num1= parseInt(document.getElementById("txtFirstNumber").value);
+num2= parseInt(document.getElementById("txtSecondNumber").value);
+mod=num1 % num2;
+document.getElementById("txtAnswer").value=mod;
+}
+
+function abc()
+{ 
+document.getElementById("txtFirstNumber").value="";
+document.getElementById("txtSecondNumber").value="";
+document.getElementById("txtAnswer").value="";
+}
+</script>
+<style>
+@media print{
+.no-print{
+display:none
+}}
+</style>
+<link rel="stylesheet" href="table.css">
+</head>
+<body>
+<table border="1" align=center>
+<tr>
+<th>First number:</th>
+<td colspan=4><input  id="txtFirstNumber"></td>
+</tr>
+<tr>
+<th>Second number</th>
+<td colspan=4><input  id="txtSecondNumber"></td></tr>
+<tr>
+<th>Sum</th>
+<td colspan=4><input  id="txtAnwer"></td></tr>
+<tr><td>
+<button onClick="add()">+</button></td>
+<td><button onClick="sub()">-</button></td>
+
+<td><button onClick="mul()">*</button></td>
+<td ><button onClick="div()">/</button></td>
+<td ><button onClick="mod()">%</button></td></tr>
+<tr>
+<th colspan=5><button onClick="abc()">clear</button></th>
+<td ><button onClick="window.print()" class="no-print">print this page</button></td></tr>
+</table>
+</body>
+</html>
